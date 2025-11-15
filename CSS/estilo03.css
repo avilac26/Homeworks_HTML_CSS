@@ -1,0 +1,182 @@
+/* paleta de colores #8C4303 | #FFD154 | #401E01 | #DE8F06 | #FCE0C8  */
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box; /* no tome en cuenta el grueso del borde */
+}
+
+body{
+    width: 100%;
+    height: auto;
+    background-color: #FFD154;
+}
+
+h1{
+    color: white;
+    font-size: 4em;
+}
+
+h2{
+    color: #8C4303;
+    font-size: 2.6em;
+}
+
+h3{
+    color: #8C4303;
+    font-size: 2.1em;
+    text-align: center;
+}
+
+ul{
+    padding: 2em 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    font-size: 1.3em;
+    color: #401E01;
+    padding-right: 40px;
+    text-decoration: none;
+}
+
+header{
+    width: 100%;
+    height: 200px;
+    text-align: center;
+    background-color: #DE8F06;
+}
+
+nav{
+    width: 100%;
+    height: 100px;
+    background-color: #DE8F06;
+    opacity: 0.7;
+    border: #401E01 solid 3pxxc;
+}
+
+section{
+    width: 80%;
+    height: auto;
+    margin: auto;
+    margin-top: 4%;
+    margin-bottom: 6%;
+    /* background-color: tomato; */
+
+}
+
+article{
+    width: 95%;
+    height: 50%;
+    margin: auto;
+}
+
+article img{
+    width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+form{
+    width: 100%;
+    height: auto;
+    margin: 2%;
+    color: #8C4303;
+    font-weight: bold;
+    text-align: center;
+    background-color: black;
+    padding: 3% 0;
+}
+
+form div{
+    width: 60%;
+    height: auto;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    font-size: 2em;
+}
+
+input{
+    width: 60%;
+    height: 100%;
+    margin: auto;
+    padding: 1.5%;
+    font-size: 0.7em;
+    margin-bottom: 1.5em;
+}
+
+footer{
+    width: 100%;
+    height: 150px;
+    text-align: center;
+    background-color: #DE8F06;
+}
+
+footer img{
+    width: 9%;
+    height: auto;
+    padding-left: 2.5%;
+}
+
+a:visited{
+    color: #8C4303;
+}
+
+/* el cursor por encima */
+a:hover{
+    color: yellowgreen;
+    font-size: 2em;
+}
+
+/* tocar el enlace */
+a:active{
+    color:brown
+}
+
+/* efectos en el input */
+input.focus{
+    border: 3px solid #8C4303;
+    background-color: #FFD154;
+    color: #401E01;
+    font-size: 1.5em;
+}
+
+input:hover{
+    background-color: gray;
+}
+
+/* efectos ul li */
+ul li:first-child{
+    background-color: #401E01;
+    color: #fff;
+    font-style: italic;
+}
+
+ul li:last-child{
+    background-color: #f90;
+}
+
+ul li:nth-child(4){
+    color: red;
+}
+
+nav ul li:last-child{
+    background-color: aqua;
+}
+
+/* @media */
+@media(min-width: 1024px){
+
+}
+
+@media(min-width: 620px){
+
+}
+
+@media(min-width: 420px){
+
+}
+

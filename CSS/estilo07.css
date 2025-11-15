@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+    background: rgba(188, 100, 100, 0.6);
+    font-family: monospace;
+}
+
+h1{
+    color: white;
+    font-size: 4em;
+    text-align: center;
+}
+
+/* texto del recuerdo */
+.cuadro{
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    padding: 1%;
+}
+
+img{
+    width: 100%;
+    height: auto;
+    margin: auto;
+}
+
+.galería{
+    width: 80%;
+    height: 400px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    /* padding: 1% 1%; */
+    background-color: rgba(188, 100, 100, 0.6);
+}
+
+.galería li{
+    margin: 2%;
+}
+
+.cuadro{
+    display: none;
+}
+
+/*  objeto modal */
+.cuadro:target{
+    width: 100%;
+    height: auto;
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.imagen{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagen a{
+    color: white;
+    margin: 0 10px;
+}
+
+.imagen img{
+    width: 90%;
+    height: 100%;
+    max-width: 100%;
+    border: 7px solid white;
+    /* box-sizing: border-box; */
+}
+
+.cerrar{
+    display: block;
+    background: white;
+    width: 25px;
+    height: 25px;
+    margin: 10px auto;
+    font-size: 1em;
+    color: #000;
+    border-radius: 50%;
+    line-height: 25px;
+}

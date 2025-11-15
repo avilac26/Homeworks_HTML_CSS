@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: #3b3b3b;
+}
+
+h1{
+    text-align: center;
+    font-size: 2.5em;
+}
+
+h2{
+    text-align: center;
+    font-size: 2em;
+}
+
+h3{
+    text-align: center;
+}
+
+h4{
+    font-size: 1.8em;
+}
+
+h5{
+    float: right;
+    font-size: 1.5em;
+}
+
+h6{
+    font-size: 1em;
+}
+
+header{
+    width: 100%;
+    height: 120px;
+    padding: 1.5%;
+    background-color: #8c8c8c;
+    color: #3b3b3b;
+}
+
+nav{
+    width: 70%;
+    height: 80px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.7%;
+    background-color: #050000;
+}
+
+nav a{
+    padding: 3%;
+    font-size: 1.5em;
+    color: white;
+}
+
+section{
+    width: 60%;
+    height: auto;
+    margin: 4% auto;
+    padding: 2%;
+    font-size: 1.5em;
+    color: #3b3b3b;
+    background-color: #8c8c8c;
+}
+
+section p{
+    font-size: 1.2em;
+    text-align: justify;
+    padding: 0.7em;
+}
+
+.fila{
+    width: 100%;
+    height: auto;
+    margin: auto;
+    float: left;
+    background-color: #8c8c8c;
+}
+
+.mitad1{
+    width: 50%;
+    height: auto;
+    margin: auto;
+    float: left;
+}
+
+.mitad1 img{
+    width: 95%;
+    height: auto;
+    padding: 5%;
+}
+
+.mitad2{
+    width: 50%;
+    height: auto;
+    margin: auto;
+    float: left;
+    padding-top: 11%;
+}
+
+.mitad2 h2{
+    margin-bottom: 2%;
+}
+
+.mitad2 p{
+    text-align: justify;
+    font-size: 1.2em;
+    margin-top: 1%;
+    padding: 2%;
+}
+
+aside{
+    width: 60%;
+    height: auto;
+    margin-left: 20%;
+    float: left;
+    padding: 2%;
+    font-size: 1.8em;
+    color: #3b3b3b;
+    text-align: justify;
+    background-color: #787878;
+}
+
+footer{
+    width: 100%;
+    height: 400px;
+    float: left;
+    margin-top: 5%;
+    padding: 1%;
+    font-size: 1.5em;
+    color: #050000;
+    background-color: #8c8c8c;
+}
+
+footer a{
+    color: white;
+    margin-top: 6%;
+    margin-left: 8%;
+    padding: 3%;
+}
+
+.copy{
+    width: 100%;
+    height: auto;
+    margin: auto;
+    margin-top: 4%;
+    text-align: center;
+}
+
+/* área de @media */
+/* @media xxlarge */
+
+@media (max-width: 1425px){
+    .fila{
+        width: 100%;
+        height: auto;
+        margin: auto;
+        margin-bottom: 5%;
+    }
+
+    .mitad2{
+        padding-top: 5%;
+    }
+
+    .mitad2 p{
+        width: 100%;
+        height: auto;
+        font-size: 1.5em;
+    }
+
+    footer h6{
+        font-size: 1.5em;
+        margin-left: 6%;
+    }
+
+    .copy{
+        width: 100%;
+        height: auto;
+        margin-top: 4%;
+        text-align: center;
+
+    }
+}
+
+/* ajuste del estilo a partir de 1024px */
+
+@media (max-width: 1024px){
+    .fila{
+        width: 100%;
+        height: auto;
+        margin: auto;
+        margin-bottom: 5%;
+    }
+
+    .mitad1{
+        width: 100%;
+    }
+
+    .mitad1 img{
+        width: 85%;
+        height: auto;
+        margin: auto;
+        float: none;
+        padding-left: 20%;
+    }
+
+    .mitad2{
+        width: 100%;
+        height: auto;
+        font-size: 1.2em;
+    }
+
+    aside{
+        width: 80%;
+        height: auto;
+        margin: 4% auto;
+        padding: 1%;
+        float: none;
+        font-size: 1.1em;
+    }
+
+    footer{
+        width: 100%;
+        height: 300px;
+        margin-top: 0;
+        float: left;
+        padding: 1%;
+        font-size: 1.5em;
+    }
+
+    footer a{
+        margin-top: 6%;
+        margin-left: 8%;
+        padding: 1%;
+    }
+
+    footer h6{
+        text-align: center;
+    }
+
+    .copy{
+        width: 100%;
+        height: auto;
+        margin-top: 4%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 620px){
+    section{
+        width: 100%;
+        height: auto;
+        margin: auto;
+        padding: 1%;
+        font-size: 1.1em;
+        text-align: justify;
+        background-color: #8c8c8c;
+        color: #3b3b3b;
+    }
+
+    aside{
+        width: 100%;
+        height: auto;
+        float: none;
+        margin-left: 0%;
+        padding: 2%;
+        background-color: #787878;
+        color: #3b3b3b;
+        font-size: 1.1em;
+        text-align: justify;
+    }
+
+    footer a{
+        margin-top: 6%;
+        margin-left: 2%;
+        padding: 2%;
+    }
+
+    .copy{
+        width: 100%;
+        height: auto;
+        margin-left: 5%;
+        margin-top: 4%;
+    }
+}

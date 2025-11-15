@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.slider {
+    position: relative;
+    width: 95%;
+    margin: 2% auto;
+}
+
+.slider-container {
+    overflow: visible;
+    width: 100%;
+}
+
+.slider-track {
+    display: flex;
+    width: 100%; /* 4 imágenes */
+    transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+    flex: 0 0 100%;
+    position: relative;
+}
+
+.slide img {
+    width: 95%;
+    height: 500px;
+    display: block;
+    margin-left: 2.5%;
+}
+
+.slide label {
+    position: absolute;
+    bottom: 0%;
+    left: 45%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 2em;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Botones izquierda/derecha */
+.slider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    font-size: 2em;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    transition: background-color 0.3s;
+}
+
+.slider button:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+.slider .prev {
+    left: 10px;
+}
+
+.slider .next {
+    right: 10px;
+}

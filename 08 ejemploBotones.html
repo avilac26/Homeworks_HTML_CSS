@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/estilo08CarruselBotones.css">
+        <title>Slider automático</title>
+    </head>
+    <body>
+        <div class="slider">
+            <button class="prev">&#10094;</button>
+            <div class="slider-container">
+                <div class="slider-track">
+                    <div class="slide">
+                        <img src="img/slider1.webp" alt="01 slider">
+                        <label>Veraneo</label>
+                    </div>
+                    <div class="slide">
+                        <img src="img/slider02.jpg" alt="02 slider">
+                        <label>Playa</label>
+                    </div>
+                    <div class="slide">
+                        <img src="img/slider03.jpg" alt="03 slider">
+                        <label>Atardecer</label>
+                    </div>
+                    <div class="slide">
+                        <img src="img/slider04.jpg" alt="04 slider">
+                        <label>Matrimonio</label>
+                    </div>
+                </div>
+            </div>
+            <button class="next">&#10095;</button>
+        </div>
+
+        <script>
+            const track = document.querySelector('.slider-track');
+            const slides = document.querySelectorAll('.slide');
+            const prevButton = document.querySelector('.prev');
+            const nextButton = document.querySelector('.next');
+            let currentIndex = 0;
+            let intervalId;
+
+            function updateSlide() {
+                track.style.transform = `translateX(-${currentIndex * 100}%)`;
+            }
+
+            function nextSlide() {
+                currentIndex = (currentIndex + 1) % slides.length;
+                updateSlide();
+            }
+
+            function prevSlide() {
+                currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+                updateSlide();
+            }
+
+            function startAutoSlide() {
+                intervalId = setInterval(nextSlide, 5000); // Cambia cada 5 segundos
+            }
+
+            function stopAutoSlide() {
+                clearInterval(intervalId);
+            }
+
+            prevButton.addEventListener('click', () => {
+                prevSlide();
+                stopAutoSlide();
+                startAutoSlide();
+            });
+
+            nextButton.addEventListener('click', () => {
+                nextSlide();
+                stopAutoSlide();
+                startAutoSlide();
+            });
+
+            // Inicia el carrusel automáticamente
+            startAutoSlide();
+        </script>
+    </body>
+</html>

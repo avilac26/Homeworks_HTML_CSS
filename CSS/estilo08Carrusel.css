@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.slider{
+    width: 95%;
+    margin: 2% auto;
+    overflow: hidden;
+}
+
+
+
+.slider ul{
+    width: 400%;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    animation: cambio 15s infinite alternate;
+    animation-timing-function: ease;
+}
+
+.slider li{
+    width: 100%;
+}
+
+.slider img{
+    width: 100%;
+}
+
+.slider label{
+    margin: 50%;
+    font-size: 2em;
+
+}
+
+@keyframes cambio{
+    0% {margin-left: 0;}
+    20% {margin-left: 0;}
+
+    25% {margin-left: -100%;}
+    45% {margin-left: -100%;}
+
+    50% {margin-left: -200%;}
+    70% {margin-left: -200%;}
+
+    75% {margin-left: -300%;}
+    100% {margin-left: -300%;}
+}

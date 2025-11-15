@@ -1,0 +1,95 @@
+/* #9c8680 #eb5e7f  #f98f6f  #dbbf6b  #c8eb6a  */
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body{
+    width: 100%;
+    height: auto;
+    background-color: cornflowerblue;
+}
+
+header{
+    width: 90%;
+    height: 350px;
+    background-color: #edc68e;
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    text-align: justify;
+}
+
+h1{
+    color: rgb(168, 103, 19);
+    font-size: 3em;
+}
+
+h2{
+    color: #8c4303;
+    font-size: 2.1em;
+}
+
+h3{
+    color: rgb(187, 75, 75);
+    font-size: 1.8em;
+}
+
+h4{
+    color: red;
+    font-size: 1em;
+}
+
+h5{
+    color: brown;
+    font-size: 0.8em;
+}
+
+article{
+    width:80%;
+    height: 200px;
+    margin: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    padding: 30px 10px 15px 20px;
+    background-color: rgba(255, 191, 71, 0.3);
+}
+.subtitulo{
+color: brown;
+text-align: justify;
+font-size: 1.3em;
+}
+
+
+
+section{
+    width: 60%;
+    height: 250px;
+    margin: auto;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    padding: 25px;
+    background-color: darkgray;
+}
+
+#subtitulo{
+    color: rgb(73, 125, 125);
+    text-align: justify;
+    font-size: 1.3em;
+    margin-top: 12px;
+}
+
+footer{
+    width: 100%;
+    height: auto;
+    margin: auto;
+    padding: 20px 35px;
+    background-color: #000;
+}
+
+footer ul{
+    color: yellow;
+    font-size: 1.4em;
+    padding: 3em;
+}
